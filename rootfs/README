@@ -1,0 +1,20 @@
+# Root File System
+
+## Folder structure
+
+```
+/
+├── bin/       # Essential user commands
+├── sbin/      # System administration utilities
+├── etc/       # System configuration files
+├── dev/       # Device files
+├── proc/      # Process and kernel information
+├── sys/       # Kernel and hardware interfaces
+├── run/       # Runtime state and temporary data
+├── tmp/       # Temporary files
+├── home/      # User home directories
+├── root/      # Root user's home directory
+├── usr/       # Applications, libraries and shared resources
+├── var/       # Variable system data (logs, caches, databases)
+└── mnt/       # Temporary mount points
+```
