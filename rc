@@ -1,0 +1,3 @@
+hostname zen
+ip link set lo up
+echo "RC successfully completed"
